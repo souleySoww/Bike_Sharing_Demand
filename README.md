@@ -86,7 +86,7 @@ python3.12 --version
 ## Clone and Configure
 
 ```bash
-git clone https://github.com/kranos212/dsp-bike-sharing-mlops.git
+git clone https://github.com/souleySoww/Bike_Sharing_Demand.git
 cd dsp-bike-sharing-mlops
 cp .env.docker.example .env
 ```
